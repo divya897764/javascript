@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(212, 204, 204);
+    color: rgb(19, 16, 16);
+}
+#buttoncontainer{
+    color: rgb(19, 16, 16);
+    border: 10px;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    justify-content: center;
+}
+button{
+    background-color: rgb(11, 106, 112);
+    color: rgb(19, 16, 16);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+#countlable{
+    font-size:70px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: block;
+}
+button:hover{
+    background-color: rgb(11, 106, 112);
+    color: rgb(19, 16, 16);
+}

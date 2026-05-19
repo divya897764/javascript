@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const a=[23,4,56,34,45,90];
+    const b=a.reduce(getmax);
+    console.log(b);
+
+
+    function getmax(accumulator,element){
+        return Math.max(accumulator,element);
+    }
+    function getmin(accumulator,element){
+        return Math.min(accumulator,element);
+    }
+    function getsum(accumulator,element){
+        return accumulator+element;
+    }
+    const c=a.reduce(getmin);
+    console.log(c);
+    const d=a.reduce(getsum);
+    console.log(d);
+
+
+
+
+
+
+
+
+</script>
+</html>
